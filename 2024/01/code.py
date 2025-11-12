@@ -1,7 +1,7 @@
 # AoC Day 1
 # @author: Friedrich
 
-with open("2024/01/file.txt") as f:
+with open("file.txt") as f:
     s = f.read()
 
 leftList = list()
