@@ -93,7 +93,7 @@ elif [ "$mode" = "test" ]; then
         create_day_folder "$i"
     done
 
-# Mode: Regular mode (only runs in December)
+# Mode: Regular mode (only runs in December) (and create folders for days before the current day, when there are not there!)
 elif [ "$mode" = "regular" ]; then
     if [ "$current_month" -eq 12 ]; then
         # On December 1, create the year folder if it doesn't exist
